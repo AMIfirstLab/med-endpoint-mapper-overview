@@ -1,7 +1,9 @@
 # Med Endpoint Mapper
 
-> [!NOTE]
-> **Code availability.** The [implementation repository](https://github.com/AMIfirstLab/med-endpoint-mapper) is private. This page preserves the original project documentation and figures. References to a public demo describe the previously published implementation. Running the examples or opening linked source files requires access to the implementation repository.
+> [!IMPORTANT]
+> **Project file access.** The complete project files are stored in the [private implementation repository](https://github.com/AMIfirstLab/med-endpoint-mapper). [See the actual file paths and access status](#project-file-access). Only authorized collaborators can open or download files labeled **Private**.
+>
+> References to a public demo describe the previously published implementation. Running the examples requires access to the implementation repository.
 
 
 **Auditable normalization of heterogeneous biomedical endpoints into reviewable concepts.**
@@ -216,40 +218,25 @@ For a governed deployment, add:
 
 Code is available under the [MIT License](LICENSE). External terminologies and mappings may require separate licenses and attribution.
 
-<details>
-<summary>Project file structure</summary>
+## Project file access
 
-```text
-med-endpoint-mapper/
-├── README.md [public]
-├── .github/
-│   └── workflows/
-│       └── ci.yml [private]
-├── assets/
-│   ├── coverage.svg [private]
-│   └── demo.gif [public]
-├── config/
-│   └── endpoints.json [private]
-├── data/
-│   └── demo_endpoints.csv [private]
-├── docs/
-│   └── ONTOLOGY_GUIDE.md [private]
-├── output/
-│   ├── .gitkeep [private]
-│   └── mapped_endpoints.csv [private]
-├── scripts/
-│   └── make_demo_gif.py [private]
-├── src/
-│   └── endpoint_mapper/
-│       ├── __init__.py [private]
-│       ├── cli.py [private]
-│       ├── mapper.py [private]
-│       └── server.py [private]
-├── tests/
-│   └── test_mapper.py [private]
-├── .gitignore [private]
-├── LICENSE [public]
-└── pyproject.toml [private]
-```
-
-</details>
+| File path | Access |
+| --- | --- |
+| [`.github/workflows/ci.yml`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/.github/workflows/ci.yml) | **Private** |
+| [`.gitignore`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/.gitignore) | **Private** |
+| [`LICENSE`](./LICENSE) | Public |
+| [`README.md`](./README.md) | Public |
+| [`assets/coverage.svg`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/assets/coverage.svg) | **Private** |
+| [`assets/demo.gif`](./assets/demo.gif) | Public |
+| [`config/endpoints.json`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/config/endpoints.json) | **Private** |
+| [`data/demo_endpoints.csv`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/data/demo_endpoints.csv) | **Private** |
+| [`docs/ONTOLOGY_GUIDE.md`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/docs/ONTOLOGY_GUIDE.md) | **Private** |
+| [`output/.gitkeep`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/output/.gitkeep) | **Private** |
+| [`output/mapped_endpoints.csv`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/output/mapped_endpoints.csv) | **Private** |
+| [`pyproject.toml`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/pyproject.toml) | **Private** |
+| [`scripts/make_demo_gif.py`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/scripts/make_demo_gif.py) | **Private** |
+| [`src/endpoint_mapper/__init__.py`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/src/endpoint_mapper/__init__.py) | **Private** |
+| [`src/endpoint_mapper/cli.py`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/src/endpoint_mapper/cli.py) | **Private** |
+| [`src/endpoint_mapper/mapper.py`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/src/endpoint_mapper/mapper.py) | **Private** |
+| [`src/endpoint_mapper/server.py`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/src/endpoint_mapper/server.py) | **Private** |
+| [`tests/test_mapper.py`](https://github.com/AMIfirstLab/med-endpoint-mapper/blob/5378cbdda61c3ed20b83b299a28cd59fbca081ed/tests/test_mapper.py) | **Private** |
